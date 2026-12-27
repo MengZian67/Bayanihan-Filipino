@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bayanihan: The Filipino Spirit of Unity</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="loader">Bayanihan…</div>
+    <div id="progress"></div>
+    <div id="glow"></div>
+
+    <header>
+        <a class="logo" href="#home">🛖 Bayanihan</a>
+        <button id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+        <nav id="nav" aria-label="Main"></nav>
+        <input id="search" type="search" placeholder="Search, then Enter" aria-label="Search the site">
+        <button id="theme" aria-label="Toggle dark mode">🌓</button>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <h1>BAYANIHAN</h1>
+            <p id="typing" aria-label="The Filipino tradition of unity, cooperation, and community spirit"></p>
+            <p>“Together We Build, Together We Rise.”</p>
+            <div class="row">
+                <a class="btn" href="#meaning">Learn More</a>
+                <a class="btn alt" href="#videos">Watch Video</a>
+                <a class="btn alt" href="resources/Bayanihan.pdf" download>Download PDF</a>
+            </div>
+        </section>
+
+        <section id="meaning">
+            <h2>What is Bayanihan?</h2>
+            <p>Bayanihan is the Filipino custom of neighbours working together for someone in need, without expecting
+                payment. The word is linked to <em>bayan</em> (town or nation) and <em>bayani</em> (hero). Its
+                best-known image is a group carrying a nipa hut on bamboo poles to a new site, followed by a shared
+                meal. Today it describes any community effort, from disaster relief to online fundraising.</p>
+            <div class="grid" data-list="meaning"></div>
+        </section>
+
+        <section id="history">
+            <h2>History</h2>
+            <div class="timeline" id="timeline"></div>
+        </section>
+
+        <section id="examples">
+            <h2>Traditional Bayanihan</h2>
+            <div class="grid" data-list="traditional"></div>
+            <h2>Modern Bayanihan</h2>
+            <div class="grid" data-list="modern"></div>
+        </section>
+
+        <section id="values">
+            <h2>Filipino Values</h2>
+            <div class="grid colors" data-list="values"></div>
+            <h2>Why It Matters</h2>
+            <div class="grid stats">
+                <div class="card"><b data-count="7641">0</b>
+                    <p>Islands, roughly, where communities look after one another</p>
+                </div>
+                <div class="card"><b data-count="2021">0</b>
+                    <p>Year community pantries spread across the country</p>
+                </div>
+                <div class="card"><b data-count="10">0</b>
+                    <p>Benefits listed below</p>
+                </div>
+            </div>
+            <div class="grid" data-list="benefits"></div>
+        </section>
+
+        <section id="gallery">
+            <h2>Gallery</h2>
+            <div class="grid" id="photos"></div>
+        </section>
+
+        <section id="videos">
+            <h2>Videos</h2>
+            <div class="grid" id="videoList"></div>
+        </section>
+
+        <section id="resources">
+            <h2>Learning Resources</h2>
+            <div class="grid" id="files"></div>
+        </section>
+
+        <section id="quiz">
+            <h2>Quiz</h2>
+            <div class="card" id="quizBox" aria-live="polite"></div>
+        </section>
+
+        <section id="facts">
+            <h2>Fun Facts</h2>
+            <div class="grid" data-list="facts"></div>
+        </section>
+
+        <section id="quotes">
+            <h2>Filipino Sayings</h2>
+            <div class="card center">
+                <blockquote id="quote"></blockquote>
+                <p id="meaningQ"></p>
+                <button class="btn" id="prev">Previous</button> <button class="btn" id="next">Next</button>
+            </div>
+        </section>
+
+        <section id="map">
+            <h2>Bayanihan Across the Islands</h2>
+            <p>Select an island group (simplified map).</p>
+            <div class="row">
+                <svg viewBox="0 0 200 300" width="220" aria-label="Philippine island groups">
+                    <path tabindex="0" role="button" aria-label="Luzon" data-r="Luzon"
+                        d="M60 10L120 20L110 90L140 140L105 130L70 100Z" />
+                    <path tabindex="0" role="button" aria-label="Visayas" data-r="Visayas"
+                        d="M60 160L100 150L105 190L75 200ZM115 155L150 165L140 200L115 190Z" />
+                    <path tabindex="0" role="button" aria-label="Mindanao" data-r="Mindanao"
+                        d="M85 220L150 210L175 260L140 290L120 260L70 250Z" />
+                </svg>
+                <div class="card" id="region" aria-live="polite">Choose Luzon, Visayas or Mindanao.</div>
+            </div>
+        </section>
+
+        <section id="about">
+            <h2>About This Website</h2>
+            <div class="card">
+                <p><b>Purpose:</b> to teach and preserve the spirit of Bayanihan.</p>
+                <p><b>Objectives and outcomes:</b> visitors can define Bayanihan, trace its history, name related values
+                    and plan one way to help.</p>
+                <p><b>Audience:</b> students, teachers and anyone curious about Filipino culture.</p>
+            </div>
+            <h2>About the Developer</h2>
+            <div class="card center">
+                <img class="avatar" src="images/developer.jpg" alt="Developer photo" loading="lazy">
+                <h3>Loue Jay Montebon</h3>
+                <p>Information Management, Shu-Te University</p>
+                <p>Hi, I'm Loue Jay Montebon, a second-year Information Management student at Shu-Te University. I'm interested in web design and Filipino culture. I created this website to share the spirit of Bayanihan and encourage others to help their communities. In my free time, I enjoy playing basketball. Someday, I hope to work as a web developer.</p>
+                <p><a href="mailto:louejaymontebon171@gmail.com">Email</a>
+                    <a href="https://github.com/MengZian67">GitHub</a>
+                    <a href="https://www.facebook.com/share/14zbTxrT8A1/?mibextid=wwXIfr">Facebook</a>
+                    <a href="https://www.instagram.com/zian_ishndsm?hvrq=MWdpdDFza2NnMjYzZg%3D%3D&utm_source=qr">Instagram</a>
+                </p>
+                <a class="btn" href="resources/resume.pdf" download>Resume</a>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <form class="card" id="form" novalidate>
+                <label>Full name<input name="name" required></label>
+                <label>Email<input name="email" type="email" required></label>
+                <label>Subject<input name="subject" required></label>
+                <label>Message<textarea name="message" rows="4" required></textarea></label>
+                <p id="formMsg" role="status"></p>
+                <button class="btn">Send message</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <div class="wave"></div>
+        <p>🇵🇭 <a href="#home">Home</a> | <a href="#resources">Resources</a> | <a href="#contact">Contact</a> | <a
+                href="https://facebook.com">Facebook</a></p>
+        <p>© <span id="year"></span> Bayanihan Website</p>
+    </footer>
+    <button id="top" aria-label="Back to top">↑</button>
+    <dialog id="lightbox"><img alt="">
+        <p></p>
+        <form method="dialog"><button class="btn">Close</button></form>
+    </dialog>
+    <script src="map.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
